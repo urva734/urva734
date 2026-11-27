@@ -105,13 +105,24 @@ Building from scratch, no BioPython dependency - Tested on `1AKI - Lysozyme (129
 
 <div align="center">
 
+
+### **" Code is like humor. When you have to explain it, it's bad. "**
+**- Cory House**
+
+<br>
+
+**Thanks for visiting! Let's build something amazing for Biology + Code 🧬💻**
+
+</div>
+
 ### Hi there, I'm Urva 👋
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E97F7&center=true&vCenter=true&width=650&lines=Bioinformatics+Student+%40+IUB;Aspiring+Computational+Biologist+%26+Developer;Building+PDB+Geometry+Tools+in+Python;Biology+%2B+Code+%3D+Future)](https://git.io/typing-svg)
 
 > Building tools at the intersection of **Biology, Medicine & Code**.
 
-> **Approach:** I don't trust output without verification. Every tool I build checks itself against a reference before it reports a result.
+**Approach:** I work where AI meets biology — and in biology, a wrong result isn't just a bug, it can be unsafe. So I build, then I verify every result against a trusted reference before I trust it.
+
 >
 > If it doesn't validate, it doesn't ship.
 
@@ -137,7 +148,7 @@ Building from scratch, no BioPython dependency - Tested on `1AKI - Lysozyme (129
 
 🎓 **Currently:** BS Bioinformatics Undergraduate 
 
-💡 **Goal:** Aspiring Computational Biologist & Software Developer | Open to roles in Bioinformatics, Genomics Software & Web Development.
+💡 **Goal:** Aspiring Computational Biologist & Developer | Open to roles in Bioinformatics, Genomics Software & Research.
 
 ---
 
@@ -215,15 +226,6 @@ Building from scratch, no BioPython dependency - Tested on `1AKI - Lysozyme (129
 </div>
 
 <div align="center">
-
-### **" Code is like humor. When you have to explain it, it's bad. "**
-**- Cory House**
-
-<br>
-
-**Thanks for visiting! Let's build something amazing for Biology + Code 🧬💻**
-
-</div>
 
 ### **" Code is like humor. When you have to explain it, it's bad. "**
 **- Cory House**
