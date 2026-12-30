@@ -53,7 +53,7 @@ Building from scratch, no BioPython dependency - Tested on `1AKI - Lysozyme (129
 
 <div align="center">
 
-#### 🧬 Human Mitochondrial Transcriptome Atlas
+#### 🧬 Human Mitochondrial Genome Atlas
 *End-to-end pipeline: Genome architecture → GC-skew origins → Recoding → tRNA punctuation → MELAS disease.*
 *Validated against NC_012920.1 — If it didn't match, it didn't ship.*
 
