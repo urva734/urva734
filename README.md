@@ -13,7 +13,7 @@
 
 🔬 **What I Build:**
 - **Structural Bioinformatics** - PDB Geometry Validators (Bond Length, Angle, Ramachandran)
-- **Genomics Tools** - Mitochondrial Transcriptome Atlas, Phylogeny Pipelines
+- **Genomics Tools** - Mitochondrial Genome Atlas, Phylogeny Pipelines
 - **Medical Systems** - Pharmacy & Hospital Management Systems
 - **Web & Mobile Apps** - Responsive websites & Flutter Apps
 
