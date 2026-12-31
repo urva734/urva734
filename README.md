@@ -61,9 +61,9 @@ Building from scratch, no BioPython dependency - Tested on `1AKI - Lysozyme (129
 
 <br>
 
-#### 🌳 PhyloPseudo Pipeline — Bacterial Phylogeny
-*End-to-end pipeline: FASTA merge → GC → MUSCLE → ML tree (1000 bootstrap).*
-*If it didn't align, it didn't tree.*
+#### 🌳 PhyloPseudo Pipeline, pqqD Phylogeny in Pseudomonas
+*Python + R + MEGA12 pipeline: 6 NCBI pqqD sequences → GC analysis → MUSCLE alignment → ML tree (1000 bootstrap).*
+
 
 [![SOURCE CODE](https://img.shields.io/badge/SOURCE%20CODE-000000?style=for-the-badge&logo=github)](https://github.com/urva734/phylo-pseudo-pipeline)
 
