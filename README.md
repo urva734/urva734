@@ -57,7 +57,7 @@ Building from scratch, no BioPython dependency - Tested on `1AKI - Lysozyme (129
 *End-to-end pipeline: Genome architecture → GC-skew origins → Recoding → tRNA punctuation → MELAS disease.*
 *Validated against NC_012920.1 — If it didn't match, it didn't ship.*
 
-[![SOURCE CODE](https://img.shields.io/badge/SOURCE%20CODE-000000?style=for-the-badge&logo=github)](https://github.com/urva734/mito-transcriptome-atlas)
+[![SOURCE CODE](https://img.shields.io/badge/SOURCE%20CODE-000000?style=for-the-badge&logo=github)](https://github.com/urva734/mitochondrial-genome-atlas)
 
 <br>
 
